@@ -1,9 +1,4 @@
-
-
-
-
-
-
+![Logo do Site](https://raw.githubusercontent.com/Mangayaki/UML/main/polvinhocutecute.png)
 
 Nosso projeto consiste em criar um site seguro de busca e download de conteúdo literário
 asiático. Nele será possível encontrar uma vasta gama de manhwas, manhua, mangás,
