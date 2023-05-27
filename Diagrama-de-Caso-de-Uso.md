@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Mangayaki/UML/main/mangayaki%20Use%20Case%20diagram.png)
