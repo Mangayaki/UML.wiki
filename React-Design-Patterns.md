@@ -14,3 +14,10 @@ Nesse exemplo, o valor atual do input é controlado pelo componente pai através
 
 e o uso de Controlled Components nos permite utilizar o conceito de Conditional rendering isso significa que dependendo da ação que for tomada o componente pai pode exibir um componente diferente fazendo com que o nosso site se torne mais dinâmico e performático 
 
+
+## React Hooks
+
+os Reacts Hooks foram adicionados na versão 16.8, Essas funções permitem que os desenvolvedores usem o React sem necessidade de classes que foi um padrão bastante usado no React antes das Functions Components viraram um padrão aceito pela comunidade que utilizava a tecnologia.
+
+O React possui diversos Hooks pré-prontos como o useEffect e o useState que são os mais utilizados porém o React tambem permite que criemos nossos proprios Hooks afim de podermos criar a nossa propria logica para gerenciar um estado que queremos alterar 
+
